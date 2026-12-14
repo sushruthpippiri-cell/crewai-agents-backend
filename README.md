@@ -18,7 +18,7 @@ Ten single-agent CrewAI crews exposed as POST routes `/agent1` … `/agent10`.
 ## Run
 ```
 pip install -r requirements.txt
-export OPENAI_API_KEY=sk-...
+export GEMINI_API_KEY=...
 uvicorn app:app --reload
 ```
 

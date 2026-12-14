@@ -4,7 +4,7 @@ from pydantic import BaseModel
 
 app = FastAPI(title="CrewAI agents")
 
-MODEL = "gpt-4o-mini"  # needs OPENAI_API_KEY in the environment
+MODEL = "gemini/gemini-3.5-flash-lite"  # needs GEMINI_API_KEY in the environment
 
 # (role, goal) for /agent1 .. /agent10
 AGENTS = [
